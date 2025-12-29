@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Aarogyamitra",
+  "description": "A comprehensive medical assistance and hospital navigation platform for Andhra Pradesh, featuring insurance-based discovery  patient portal with secure report management, and admission concierge services.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
